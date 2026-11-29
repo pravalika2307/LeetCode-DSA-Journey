@@ -36,9 +36,9 @@ All counts below are verified directly against the solution files in this reposi
 
 ### Overall Progress
 
-- **Total Unique Problems Documented:** `218`
-- **Easy:** `84` (38.5%)
-- **Medium:** `112` (51.4%)
+- **Total Unique Problems Documented:** `226`
+- **Easy:** `88` (38.5%)
+- **Medium:** `116` (51.4%)
 - **Hard:** `22` (10.1%)
 
 ### Topic-Wise Distribution
